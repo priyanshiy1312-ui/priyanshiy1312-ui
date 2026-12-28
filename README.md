@@ -1,4 +1,5 @@
-```html
+
+
 <!-- ================= HEADER ================= -->
 
 <p align="center">
@@ -91,8 +92,6 @@
 
 </p>
 
----
-
 # 🎯 Current Goals
 
 - ✔️ Contribute to Open Source
@@ -110,18 +109,6 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=priyanshiy1312-ui&theme=tokyonight" width="48%"/>
 
 </div>
-
----
-
-# 🏆 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshiy1312-ui&show_icons=true&theme=tokyonight&hide_border=true&title_color=3959A8&icon_color=AE5F7C&text_color=9F9F9F&bg_color=0D1117&include_all_commits=true" width="75%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshiy1312-ui&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117" width="45%"/>
-</p>
 
 ---
 
@@ -154,4 +141,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E88A8,50:3959A8,100:4B4BA8&height=120&section=footer" width="100%"/>
 </p>
-```
